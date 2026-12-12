@@ -350,17 +350,17 @@ const projects=[
   m:[['50+','API endpoints'],['100%','citation accuracy'],['87.5%','hit@5']],
   stack:['Python','FastAPI','React','PostgreSQL','Gemini','FAISS','Docker'],
   pts:['Built a full-stack AI platform with 50+ REST API endpoints that turns research PDFs into page-cited findings, reviewable policy briefs, and a knowledge graph that updates incrementally as new papers are added.','Designed a RAG pipeline using Gemini, semantic search and server-side citation validation, reaching 100% citation accuracy and 87.5% retrieval hit@5 on a manually verified test set.','Engineered NLP-based concept matching and clustering for the evolving graph with 0 duplicate concepts and all existing nodes preserved. Dockerized and covered by 40 automated tests.'],
-  vis:'graph',shot:'img/r2i.webp',alt:'Research2Impact AI dashboard showing documents, findings, recommendations and themes'},
+  vis:'graph',shot:'r2i.webp',alt:'Research2Impact AI dashboard showing documents, findings, recommendations and themes'},
  {id:'gameops',name:'GameOps Control Center',cat:['full','rt'],short:'Real-time monitoring dashboard for a simulated multiplayer matchmaking system under configurable traffic.',
   m:[['3,900+','join requests'],['390','matches'],['16.3 ms','avg response']],
   stack:['Python','FastAPI','Redis','JavaScript'],
   pts:['Built and deployed a real-time monitoring dashboard for a simulated matchmaking system with 10-player matches and 4 traffic scenarios: peak hours, launch events, tournaments and stress tests.','Wrote Python load-testing and simulation scripts generating 1,000 player requests, tracking successes, failures, execution time and requests per second.','Connected a FastAPI backend with Redis that processed 3,900+ join requests into 390 matches at 16.3 ms average response time (118.96 ms max), with duplicate-request blocking and player-removal tracking.'],
-  vis:'pulse',shot:'img/gameops.webp',alt:'GameOps Control Center dashboard with traffic scenarios and live matchmaking metrics'},
+  vis:'pulse',shot:'gameops.webp',alt:'GameOps Control Center dashboard with traffic scenarios and live matchmaking metrics'},
  {id:'pneu',name:'Pneumonia Detection',cat:['ai'],short:'Computer vision pipeline that detects and localizes pneumonia in chest X-rays, with explainable attention maps.',
   m:[['YOLOv8','detection'],['Grad-CAM','explainability']],
   stack:['Python','YOLOv8','TensorFlow','Grad-CAM'],
   pts:['Developed a deep learning pipeline for pneumonia detection and localization in chest X-rays using YOLOv8 object detection, with image preprocessing and data augmentation.','Applied Grad-CAM visualizations to study model attention and make predictions easier to explain.'],
-  vis:'scan',shot:'img/pneumonia.webp',alt:'Pneumonia detection pipeline from data collection through YOLOv8 detection and Grad-CAM explainability',fit:'contain'}
+  vis:'scan',shot:'pneumonia.webp',alt:'Pneumonia detection pipeline from data collection through YOLOv8 detection and Grad-CAM explainability',fit:'contain'}
 ];
 const skills=[
  {k:'swe',t:'Software engineering',d:'Backends, APIs and the frontends that sit on top of them.',bars:[['Python',92],['FastAPI / REST',88],['React / JS / TS',78],['SQL & databases',82],['DSA & OOP',86]],tags:['Java','C','HTML','CSS','Tailwind CSS','Firebase','PostgreSQL','MySQL','Redis','SQLite','Docker','Git','GitHub','DBMS']},
