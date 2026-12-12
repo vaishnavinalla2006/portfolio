@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nalla Vaishnavi Reddy</title>
+<meta name="description" content="Nalla Vaishnavi Reddy: software developer and AI engineer. Full-stack and AI projects with Python, FastAPI, React, RAG and computer vision.">
+<meta name="author" content="Nalla Vaishnavi Reddy">
+<meta name="theme-color" content="#07080b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nalla Vaishnavi Reddy | Software Developer and AI Engineer">
+<meta property="og:description" content="Full-stack and AI projects: RAG platforms, real-time dashboards and computer vision.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='.5' stop-color='%2338c8ff'/%3E%3Cstop offset='1' stop-color='%23ff4fa3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='6' y='6' width='52' height='52' rx='12' fill='%2314171d'/%3E%3Crect x='18' y='30' width='10' height='4' rx='2' fill='%23fff'/%3E%3Crect x='36' y='30' width='10' height='4' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07080b;--panel:#0c0e13;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--ink:#eceef3;--mute:#8d93a3;--a1:#7c5cff;--a2:#38c8ff;--a3:#3dffa0;--a4:#ffd23d;--a5:#ff6a3d;--rainbow:conic-gradient(from 200deg,#7c5cff,#38c8ff,#3dffa0,#ffd23d,#ff6a3d,#ff4fa3,#7c5cff);--mono:"JetBrains Mono",ui-monospace,monospace;--head:"Space Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:120px 120px;background-position:-1px -1px}
+h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0;font-weight:600;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.lbl{font:500 12px/1 var(--mono);color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line2);background:#11141b;color:var(--ink);font:500 14px var(--mono);text-decoration:none;cursor:pointer;transition:border-color .2s,transform .2s}
+.btn:hover{border-color:#fff;transform:translateY(-1px)}
+.btn.glow{border:1px solid transparent;background:linear-gradient(#11141b,#11141b) padding-box,var(--rainbow) border-box}
+:focus-visible{outline:2px solid var(--a2);outline-offset:3px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,8,11,.72);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:600 17px var(--head);text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--rainbow);display:grid;place-items:center;position:relative}
+.logo i::after{content:"";position:absolute;inset:3px;border-radius:7px;background:#14171d}
+.logo i b{position:relative;z-index:1;width:14px;height:2px;background:#fff;box-shadow:0 0 0 0 #fff;border-radius:2px;display:block}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{font:500 13px var(--mono);color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px}
+.links a:hover,.links a.on{color:var(--ink);background:rgba(255,255,255,.05)}
+.menu{display:none;margin-left:auto;background:none;border:1px solid var(--line2);color:var(--ink);border-radius:10px;width:44px;height:44px;cursor:pointer;font:500 12px var(--mono)}
+@media(max-width:860px){.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:#0a0b0f;border-bottom:1px solid var(--line);padding:10px 20px}.links.open{display:flex}.menu{display:block}nav.top .btn{display:none}}
+</style>
+<nav class="top">
+  <div class="wrap">
+    <a class="logo" href="#home"><i><b></b></i>Vaishnavi</a>
+    <div class="links" id="links">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <a class="btn glow" href="#contact">Hire me ↗</a>
+  </div>
+</nav>
+
+<style>
+.hero{padding:22px 0 0}
+.stage{position:relative;border:1px solid var(--line2);border-radius:22px;background:radial-gradient(ellipse at 50% 85%,rgba(124,92,255,.16),transparent 60%),var(--panel);height:min(86vh,780px);min-height:620px;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:25% 100%,25% 100%;background-position:12.5% 0;opacity:.6;pointer-events:none}
+.tabs{position:absolute;top:34px;left:0;right:0;display:flex;gap:0;padding-left:12%;transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.tab{flex:none;display:flex;align-items:stretch;height:52px;border:1px solid var(--line);color:var(--mute);background:transparent;font:500 13px var(--mono);cursor:pointer;padding:0;transition:color .3s,border-color .3s}
+.tab span{display:grid;place-items:center;padding:0 16px;border-right:1px solid inherit}
+.tab span:first-child{border-right:1px solid var(--line);min-width:58px}
+.tab span:last-child{padding:0 28px;min-width:260px}
+.tab.on{color:var(--ink);border-color:rgba(255,255,255,.7);box-shadow:0 0 0 6px rgba(255,255,255,.03)}
+.intro{position:absolute;left:clamp(18px,4vw,48px);bottom:clamp(22px,5vh,48px);z-index:3;max-width:560px}
+.hello{font:500 13px var(--mono);color:var(--mute);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.hello::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a3);box-shadow:0 0 12px var(--a3)}
+.intro h1{font-size:clamp(34px,5.4vw,64px);font-weight:500}
+.intro h1 .box{display:inline-block;border:1px solid var(--line2);border-radius:12px;padding:0 14px 4px;margin-left:-14px;background:rgba(12,14,19,.6)}
+.role{margin:16px 0 22px;font-size:17px;color:#c6cad4;min-height:1.6em}
+.role b{font-weight:500;color:#fff}
+.caret{display:inline-block;width:9px;height:1.1em;background:var(--a2);vertical-align:-3px;margin-left:3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.pager{position:absolute;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-end;gap:12px;z-index:3}
+.pager a{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 11px var(--mono);color:transparent;min-height:20px}
+.pager a::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--mute)}
+.pager a.on{color:var(--ink)}.pager a.on::after{background:#fff;box-shadow:0 0 8px #fff}
+.pager a:hover{color:var(--mute)}
+.hint{position:absolute;right:22px;bottom:22px;font:500 11px var(--mono);color:var(--mute);z-index:3}
+@media(max-width:760px){.pager,.hint{display:none}.intro{top:110px;bottom:auto;right:18px}.stage{min-height:700px}}
+</style>
+<header class="hero wrap" id="home">
+  <div class="stage" id="stage">
+    <div class="tabs" id="tabs"></div>
+
+    <div class="intro">
+      <div class="hello">Open to SDE and AI engineer roles</div>
+      <h1><span class="box">Nalla Vaishnavi</span><br>Reddy</h1>
+      <p class="role" id="role">I build <b id="typed"></b><span class="caret"></span></p>
+      <div class="cta">
+        <a class="btn glow" href="#work">See my work ↓</a>
+        <a class="btn" href="https://github.com/vaishnavinalla2006" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <style>
+    .bot{position:absolute;left:58%;bottom:-40px;transform:translateX(-50%);width:360px;perspective:900px;z-index:2;pointer-events:none}
+    .head{position:relative;width:250px;height:226px;margin:0 auto;transform-style:preserve-3d;will-change:transform}
+    .shell{position:absolute;inset:0;border-radius:52px;background:linear-gradient(160deg,#e7e9ec,#b9bdc3 45%,#80858d);box-shadow:inset -10px -14px 24px rgba(0,0,0,.35),inset 8px 10px 18px rgba(255,255,255,.6);transition:box-shadow .2s}
+    .rim{position:absolute;inset:16px 16px 20px;border-radius:40px;background:var(--rainbow);padding:10px;box-shadow:0 0 30px rgba(124,92,255,.35)}
+    .rim::before{content:"";position:absolute;inset:0;border-radius:40px;background:var(--rainbow);filter:blur(16px);opacity:.45;z-index:-1}
+    .bezel{width:100%;height:100%;border-radius:30px;background:#8e939a;padding:9px;box-shadow:inset 0 2px 6px rgba(0,0,0,.5)}
+    .screen{position:relative;width:100%;height:100%;border-radius:22px;background:#121419;overflow:hidden;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:14px 14px;box-shadow:inset 0 0 24px rgba(0,0,0,.9)}
+    .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(255,255,255,.13),transparent 40%)}
+    .face{position:absolute;left:50%;top:50%;display:flex;gap:30px;transform:translate(-50%,-50%);will-change:transform}
+    .eye{width:30px;height:5px;border-radius:3px;background:#f4f6fb;box-shadow:0 0 10px rgba(255,255,255,.8);transition:height .09s,transform .2s}
+    .eye.blink{height:1px}
+    .face.happy .eye{height:14px;border-radius:14px 14px 0 0;background:transparent;border:4px solid #f4f6fb;border-bottom:0}
+    .ear{position:absolute;top:70px;width:30px;height:84px;border-radius:14px;background:linear-gradient(90deg,#7c8188,#c9ccd1);transform:translateZ(-20px)}
+    .ear.l{left:-20px}.ear.r{right:-20px;background:linear-gradient(90deg,#c9ccd1,#6f747b)}
+    .ear::after{content:"";position:absolute;left:50%;top:22px;width:6px;height:40px;margin-left:-3px;border-radius:3px;background:#5b6067}
+    .ant{position:absolute;left:50%;top:-30px;width:4px;height:30px;margin-left:-2px;background:#9a9fa6}
+    .ant::after{content:"";position:absolute;left:-6px;top:-10px;width:16px;height:16px;border-radius:50%;background:var(--rainbow);box-shadow:0 0 16px #7c5cff;animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{50%{box-shadow:0 0 28px #38c8ff;transform:scale(1.15)}}
+    .neck{width:70px;height:26px;margin:-6px auto 0;background:linear-gradient(90deg,#5d6269,#a3a8ae,#5d6269);border-radius:6px}
+    .torso{position:relative;width:300px;height:220px;margin:0 auto;border-radius:60px 60px 20px 20px;background:linear-gradient(160deg,#dfe2e6,#a9aeb5 50%,#6f747b);box-shadow:inset -10px -10px 24px rgba(0,0,0,.35),inset 8px 8px 16px rgba(255,255,255,.5)}
+    .leds{position:absolute;left:50%;top:40px;transform:translateX(-50%);display:flex;gap:8px}
+    .leds i{width:10px;height:10px;border-radius:50%;animation:led 2s ease-in-out infinite}
+    .leds i:nth-child(1){background:#ff6fd8;box-shadow:0 0 10px #ff6fd8}
+    .leds i:nth-child(2){background:#38c8ff;box-shadow:0 0 10px #38c8ff;animation-delay:.3s}
+    .leds i:nth-child(3){background:#a98bff;box-shadow:0 0 10px #a98bff;animation-delay:.6s}
+    @keyframes led{50%{opacity:.35}}
+    .vent{position:absolute;left:50%;top:80px;transform:translateX(-50%);width:120px;height:70px;border-radius:14px;background:#8c9198;box-shadow:inset 0 3px 8px rgba(0,0,0,.4);display:flex;justify-content:space-evenly;align-items:center}
+    .vent i{width:14px;height:44px;border-radius:7px;background:#61666d;box-shadow:inset 0 2px 4px rgba(0,0,0,.5)}
+    .shadow{position:absolute;left:50%;top:228px;width:210px;height:30px;margin-left:-105px;background:radial-gradient(rgba(0,0,0,.55),transparent 70%);filter:blur(6px)}
+    @media(max-width:1000px){.bot{left:66%;transform:translateX(-50%) scale(.85);transform-origin:bottom center}}
+    @media(max-width:760px){.bot{left:50%;transform:translateX(-50%) scale(.72)}}
+    </style>
+    <div class="bot" aria-hidden="true">
+      <div class="head" id="head">
+        <div class="ear l"></div><div class="ear r"></div>
+        <div class="ant"></div>
+        <div class="shell"></div>
+        <div class="rim"><div class="bezel"><div class="screen"><div class="face" id="face"><i class="eye"></i><i class="eye"></i></div></div></div></div>
+      </div>
+      <div class="neck"></div>
+      <div class="torso"><div class="leds"><i></i><i></i><i></i></div><div class="vent"><i></i><i></i><i></i><i></i></div></div>
+    </div>
+
+    <div class="pager" id="pager">
+      <a href="#home" class="on">Intro</a><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <div class="hint">Move your cursor</div>
+  </div>
+</header>
+
+<style>
+section{padding:120px 0 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.sh h2{font-size:clamp(32px,4.4vw,52px)}
+.sh p{color:var(--mute);max-width:440px;margin:0}
+.card{border:1px solid var(--line2);border-radius:18px;background:var(--panel)}
+.about{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.pic{position:relative;overflow:hidden;aspect-ratio:4/5}
+.pic svg{width:100%;height:100%;display:block}
+.pic .tag{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;font:500 12px var(--mono);color:#dfe3ea;background:rgba(7,8,11,.7);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:10px;padding:10px 12px}
+.pic .code{position:absolute;inset:0;pointer-events:none}
+.pic .code i{position:absolute;height:6px;border-radius:3px;opacity:0;animation:rise 4s linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-200px);opacity:0}}
+.steam path{animation:st 3s ease-in-out infinite;opacity:0}.steam path:nth-child(2){animation-delay:1.2s}
+@keyframes st{0%{transform:translateY(6px);opacity:0}40%{opacity:.5}100%{transform:translateY(-14px);opacity:0}}
+.screenglow{animation:sg 3s ease-in-out infinite}@keyframes sg{50%{opacity:.5}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}@keyframes blink{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.lockL,.lockR{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite}.lockR{animation-delay:-2.5s}@keyframes sway{50%{transform:rotate(1.4deg)}}
+.breathe{transform-box:fill-box;transform-origin:50% 100%;animation:br 4s ease-in-out infinite}@keyframes br{50%{transform:scaleY(1.012)}}
+.gem{animation:gem 2.6s ease-in-out infinite}@keyframes gem{50%{fill:#9fe8ff;filter:drop-shadow(0 0 3px #fff)}}
+.bio{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:22px}
+.bio p{margin:0;font-size:17px;color:#cdd1da;max-width:75ch}
+.bio p b{color:#fff;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:auto}
+.stats div{background:var(--panel);padding:18px 16px}
+.stats strong{display:block;font:600 clamp(26px,3vw,36px)/1 var(--head);margin-bottom:8px;background:linear-gradient(90deg,#fff,#b9c2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+.edu{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#0f1117}
+.edu b{display:block;font-weight:600}.edu span{color:var(--mute);font-size:14px}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.pic{aspect-ratio:1/1;max-height:520px}}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="about" class="wrap">
+  <div class="sh rv"><h2>Hi, I'm Vaishnavi.</h2><p>CSE (AI & ML) undergrad at VNR VJIET who likes turning research and raw data into products people can actually use.</p></div>
+  <div class="about">
+    <div class="card bio rv">
+      <span class="lbl">about me</span>
+      <p>I'm a <b>Computer Science (AI & ML)</b> undergrad building <b>full-stack and AI applications</b> with Python, FastAPI, React and LLMs. Lately that has meant RAG systems with verifiable citations, real-time dashboards backed by Redis, and computer vision models that explain what they see.</p>
+      <p>I care about the boring parts too: clean REST APIs, tests, Docker, and a solid base in data structures, algorithms, OOP and DBMS. Outside coursework I direct a 30+ member technical club and help run a 24-hour national hackathon.</p>
+      <div class="edu"><div><b>VNR Vignana Jyothi Institute of Engineering and Technology</b><span>B.Tech, CSE (AI & ML) · 2023 to 2027</span></div><div><b>9.43 / 10</b><span>CGPA</span></div></div>
+      <div class="stats">
+        <div><strong data-n="9.43" data-d="2">0</strong><span>CGPA out of 10</span></div>
+        <div><strong data-n="50" data-s="+">0</strong><span>REST endpoints in one platform</span></div>
+        <div><strong data-n="100" data-s="%">0</strong><span>citation accuracy on RAG test set</span></div>
+        <div><strong data-n="500" data-s="+">0</strong><span>problems solved across platforms</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--mute);font:500 13px var(--mono);cursor:pointer}
+.chip.on{color:#07080b;background:#eceef3;border-color:#eceef3}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.proj{position:relative;padding:24px;display:flex;flex-direction:column;gap:16px;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:transform .35s,border-color .35s;overflow:hidden}
+.proj::before{content:"";position:absolute;inset:-1px;border-radius:18px;padding:1px;background:var(--rainbow);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .35s}
+.proj:hover{transform:translateY(-4px)}.proj:hover::before{opacity:1}
+.proj .vis{height:150px;border-radius:12px;border:1px solid var(--line);background:#0f1117;overflow:hidden;position:relative}
+.shot{height:190px;border-radius:12px;border:1px solid var(--line);background:#0f1117;overflow:hidden}
+.shot img{width:100%;height:100%;display:block;object-fit:cover;object-position:top left;transition:transform .6s ease}
+.shot.contain{background:#fff}.shot.contain img{object-fit:contain;padding:6px}
+.proj:hover .shot img{transform:scale(1.04)}
+.dshot{border-radius:12px;border:1px solid var(--line);overflow:hidden;background:#0f1117}.dshot img{width:100%;display:block}.dshot.contain{background:#fff}
+.dlbl{font:500 12px var(--mono);color:var(--mute);margin-bottom:-8px}
+.proj .vis svg{width:100%;height:100%;display:block}
+.proj h3{font-size:23px}
+.proj p{margin:0;color:var(--mute);font-size:15px}
+.metric{display:flex;gap:18px;flex-wrap:wrap}
+.metric div b{display:block;font:600 22px var(--head)}
+.metric div span{font-size:12px;color:var(--mute)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.stack span{font:500 11px var(--mono);color:#c8ccd6;padding:5px 9px;border:1px solid var(--line);border-radius:6px}
+.more{font:500 12px var(--mono);color:var(--a2)}
+.proj.hide{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+dialog{width:min(760px,calc(100% - 32px));max-height:88vh;border:1px solid var(--line2);border-radius:20px;background:#0c0e13;color:var(--ink);padding:0}
+dialog::backdrop{background:rgba(3,4,6,.75);backdrop-filter:blur(6px)}
+.dlg{padding:clamp(22px,4vw,40px);display:flex;flex-direction:column;gap:18px}
+.dlg h3{font-size:clamp(26px,3.6vw,36px)}
+.dlg ul{margin:0;padding-left:20px;color:#cdd1da;display:grid;gap:10px}
+dialog .x{position:sticky;float:right;top:14px;margin:14px 14px -58px 0;z-index:2;width:44px;height:44px;border-radius:10px;border:1px solid var(--line2);background:#11141b;color:var(--ink);cursor:pointer;font-size:18px}
+</style>
+<section id="work" class="wrap">
+  <div class="sh rv"><h2>Selected work</h2>
+    <div class="filters" id="filters">
+      <button class="chip on" data-f="all">All</button><button class="chip" data-f="ai">AI / ML</button><button class="chip" data-f="full">Full-stack</button><button class="chip" data-f="rt">Real-time</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Close">✕</button><div class="dlg" id="dbody"></div></dialog>
+
+<style>
+.tl{position:relative;display:grid;gap:18px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--a1),var(--a2),var(--a3))}
+.job{position:relative;padding:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px}
+.job::before{content:"";position:absolute;left:-31px;top:32px;width:14px;height:14px;border-radius:50%;background:#07080b;border:2px solid var(--a2);box-shadow:0 0 12px var(--a2)}
+.job h3{font-size:23px}
+.job .co{color:#c8ccd6}
+.job .when{font:500 12px var(--mono);color:var(--mute);align-self:start;padding:6px 10px;border:1px solid var(--line);border-radius:6px}
+.job ul{grid-column:1/-1;margin:10px 0 0;padding-left:18px;color:var(--mute);display:grid;gap:6px}
+.job .tech{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.job .tech span{font:500 11px var(--mono);color:#c8ccd6;padding:5px 9px;border:1px solid var(--line);border-radius:6px}
+</style>
+<section id="experience" class="wrap">
+  <div class="sh rv"><h2>Experience</h2><p>Shipping frontends, contributing to real codebases, and making sense of large datasets.</p></div>
+  <div class="tl">
+    <div class="card job rv">
+      <div><h3>Software Development Contributor</h3><div class="co">Handshake AI · Project Dynamo</div></div><span class="when">Contract</span>
+      <ul><li>Implemented scoped feature changes in an existing Python codebase using shell scripts and Git/GitHub workflows.</li><li>Read through existing code structure and project specs to deliver assigned changes accurately.</li></ul>
+      <div class="tech"><span>Python</span><span>Shell</span><span>Git</span><span>GitHub</span></div>
+    </div>
+    <div class="card job rv">
+      <div><h3>Data Analyst Intern</h3><div class="co">Bluestock Fintech</div></div><span class="when">May to June 2026</span>
+      <ul><li>Integrated financial-data APIs and explored datasets of 90K+ records with Python, Pandas, SQL and SQLite.</li><li>Built exploratory visualizations in Plotly and Seaborn to study trends in financial data.</li></ul>
+      <div class="tech"><span>Python</span><span>Pandas</span><span>SQL</span><span>SQLite</span><span>Plotly</span><span>Seaborn</span></div>
+    </div>
+    <div class="card job rv">
+      <div><h3>Web Developer Intern</h3><div class="co">21Spheres · Frontend Team · Remote</div></div><span class="when">Jul to Oct 2025</span>
+      <ul><li>Built and deployed a responsive, mobile-first landing page using React.js, JavaScript and Tailwind CSS.</li><li>Kept the UI consistent across 15+ device resolutions.</li><li>Built an interactive chatbot workflow with reusable React components and frontend state management.</li><li>Focused on responsive design, reusable components and user experience.</li></ul>
+      <div class="tech"><span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:18px}
+.side{padding:10px;display:flex;flex-direction:column;gap:4px;align-self:start}
+.side button{min-height:52px;text-align:left;padding:0 16px;border-radius:12px;border:0;background:transparent;color:var(--mute);font:500 15px Inter,sans-serif;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.side button.on{background:#151821;color:#fff}
+.side button small{font:500 11px var(--mono);color:var(--mute)}
+.pane{padding:clamp(22px,3vw,34px);min-height:300px}
+.pane h3{font-size:26px;margin-bottom:6px}
+.pane > p{color:var(--mute);margin:0 0 24px}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center;font-size:15px}
+.bar i{display:block;height:8px;border-radius:4px;background:#191c25;overflow:hidden}
+.bar i b{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{padding:8px 12px;border-radius:8px;background:#12151c;border:1px solid var(--line);font-size:14px}
+.ach{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:18px}
+.ach .card{padding:22px;display:flex;flex-direction:column;gap:10px}
+.ach b{font:600 20px/1.2 var(--head)}
+.ach span{color:var(--mute);font-size:14px}
+.ach .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:#151821;border:1px solid var(--line2)}
+@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}.side{flex-direction:row;overflow-x:auto}.side button{flex:none}.side button small{display:none}.ach{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.bar{grid-template-columns:110px minmax(0,1fr)}.ach{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="wrap">
+  <div class="sh rv"><h2>Toolkit</h2><p>Two tracks, one engineer: dependable software and practical AI.</p></div>
+  <div class="sk rv">
+    <div class="card side" id="side" role="tablist"></div>
+    <div class="card pane" id="pane"></div>
+  </div>
+  <div class="ach" id="ach"></div>
+</section>
+
+<style>
+.contact{margin-top:120px;position:relative;overflow:hidden;padding:clamp(30px,6vw,72px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:center;background:radial-gradient(ellipse at 90% 10%,rgba(56,200,255,.16),transparent 50%),radial-gradient(ellipse at 10% 100%,rgba(124,92,255,.2),transparent 55%),var(--panel)}
+.contact h2{font-size:clamp(36px,5.4vw,64px)}
+.contact p{color:#c6cad4;font-size:17px;max-width:46ch}
+.rows{display:grid;gap:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:0 18px;border:1px solid var(--line2);border-radius:12px;background:#0f1117;text-decoration:none;transition:border-color .2s}
+.row:hover{border-color:#fff}
+.row span{font:500 12px var(--mono);color:var(--mute)}
+.row b{font-weight:500;overflow-wrap:anywhere;text-align:right}
+.row button{all:unset;cursor:pointer;font:500 12px var(--mono);color:var(--a2);padding:8px 0}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:40px 0 50px;color:var(--mute);font:500 12px var(--mono)}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="wrap" style="padding-top:0">
+  <div class="card contact rv">
+    <div>
+      <span class="lbl">contact</span>
+      <h2 style="margin:14px 0 18px">Let's build something useful.</h2>
+      <p>I'm looking for software engineering and AI engineering opportunities. If you have a role, a project, or just want to talk RAG pipelines, my inbox is open.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><span>email</span><b>vaishnavireddy5831@gmail.com</b><button id="copy" type="button">Copy</button></div>
+      <a class="row" href="tel:+919963142963"><span>phone</span><b>+91 99631 42963</b></a>
+      <a class="row" href="https://linkedin.com/in/nalla-vaishnavi-reddy-50700a292" target="_blank" rel="noopener"><span>linkedin</span><b>nalla-vaishnavi-reddy ↗</b></a>
+      <a class="row" href="https://github.com/vaishnavinalla2006" target="_blank" rel="noopener"><span>github</span><b>vaishnavinalla2006 ↗</b></a>
+    </div>
+  </div>
+  <footer><span>© 2026 Nalla Vaishnavi Reddy</span><span>Designed and built with care in Hyderabad</span><a href="#home" style="text-decoration:none">Back to top ↑</a></footer>
+</section>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const GH='https://github.com/vaishnavinalla2006';
+
+/* ---------- data ---------- */
+const projects=[
+ {id:'r2i',name:'Research2Impact AI',cat:['ai','full'],short:'Research intelligence platform that turns research PDFs into page-cited findings, policy briefs and a living knowledge graph.',
+  m:[['50+','API endpoints'],['100%','citation accuracy'],['87.5%','hit@5']],
+  stack:['Python','FastAPI','React','PostgreSQL','Gemini','FAISS','Docker'],
+  pts:['Built a full-stack AI platform with 50+ REST API endpoints that turns research PDFs into page-cited findings, reviewable policy briefs, and a knowledge graph that updates incrementally as new papers are added.','Designed a RAG pipeline using Gemini, semantic search and server-side citation validation, reaching 100% citation accuracy and 87.5% retrieval hit@5 on a manually verified test set.','Engineered NLP-based concept matching and clustering for the evolving graph with 0 duplicate concepts and all existing nodes preserved. Dockerized and covered by 40 automated tests.'],
+  vis:'graph',shot:'img/r2i.webp',alt:'Research2Impact AI dashboard showing documents, findings, recommendations and themes'},
+ {id:'gameops',name:'GameOps Control Center',cat:['full','rt'],short:'Real-time monitoring dashboard for a simulated multiplayer matchmaking system under configurable traffic.',
+  m:[['3,900+','join requests'],['390','matches'],['16.3 ms','avg response']],
+  stack:['Python','FastAPI','Redis','JavaScript'],
+  pts:['Built and deployed a real-time monitoring dashboard for a simulated matchmaking system with 10-player matches and 4 traffic scenarios: peak hours, launch events, tournaments and stress tests.','Wrote Python load-testing and simulation scripts generating 1,000 player requests, tracking successes, failures, execution time and requests per second.','Connected a FastAPI backend with Redis that processed 3,900+ join requests into 390 matches at 16.3 ms average response time (118.96 ms max), with duplicate-request blocking and player-removal tracking.'],
+  vis:'pulse',shot:'img/gameops.webp',alt:'GameOps Control Center dashboard with traffic scenarios and live matchmaking metrics'},
+ {id:'pneu',name:'Pneumonia Detection',cat:['ai'],short:'Computer vision pipeline that detects and localizes pneumonia in chest X-rays, with explainable attention maps.',
+  m:[['YOLOv8','detection'],['Grad-CAM','explainability']],
+  stack:['Python','YOLOv8','TensorFlow','Grad-CAM'],
+  pts:['Developed a deep learning pipeline for pneumonia detection and localization in chest X-rays using YOLOv8 object detection, with image preprocessing and data augmentation.','Applied Grad-CAM visualizations to study model attention and make predictions easier to explain.'],
+  vis:'scan',shot:'img/pneumonia.webp',alt:'Pneumonia detection pipeline from data collection through YOLOv8 detection and Grad-CAM explainability',fit:'contain'}
+];
+const skills=[
+ {k:'swe',t:'Software engineering',d:'Backends, APIs and the frontends that sit on top of them.',bars:[['Python',92],['FastAPI / REST',88],['React / JS / TS',78],['SQL & databases',82],['DSA & OOP',86]],tags:['Java','C','HTML','CSS','Tailwind CSS','Firebase','PostgreSQL','MySQL','Redis','SQLite','Docker','Git','GitHub','DBMS']},
+ {k:'ai',t:'AI & machine learning',d:'From classic ML to LLM systems that cite their sources.',bars:[['RAG & LLMs',90],['Machine learning',85],['Deep learning',80],['Computer vision',80],['NLP',78]],tags:['Scikit-learn','TensorFlow','YOLOv8','Gemini','FAISS','Semantic search','Grad-CAM']},
+ {k:'data',t:'Data analysis',d:'Exploring, cleaning and visualizing real datasets.',bars:[['Pandas',88],['SQL',84],['Plotly',80],['Seaborn',78]],tags:['SQLite','Financial-data APIs','EDA','90K+ record datasets']}
+];
+const ach=[
+ ['◆','Director, Krithomedh Technical Club','Leading a 30+ member team and coordinating a 24-hour national-level hackathon.'],
+ ['▲','2nd place, Krithoathon 2.0','Also a finalist in the Winter Coding Contest.'],
+ ['●','PwC Launchpad Program','Selected for the program.'],
+ ['■','500+ problems solved','Including 200+ on LeetCode.']
+];
+
+/* ---------- hero tabs ---------- */
+const tabList=[...projects.map(p=>p.name),'Real-time dashboards','RAG systems','Computer vision'];
+$('#tabs').innerHTML=tabList.map((t,i)=>`<button class="tab" data-i="${i}"><span>${String(i+1).padStart(2,'0')}</span><span>${t.toUpperCase()}</span></button>`).join('');
+let ti=0;
+const setTab=i=>{ti=i%tabList.length;$$('.tab').forEach((b,j)=>b.classList.toggle('on',j===ti));const b=$$('.tab')[ti];$('#tabs').style.transform=`translateX(${-b.offsetLeft+$('#tabs').children[0].offsetLeft}px)`};
+setTab(0);let tabTimer=setInterval(()=>setTab(ti+1),2800);
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;const i=+b.dataset.i;setTab(i);clearInterval(tabTimer);tabTimer=setInterval(()=>setTab(ti+1),2800);if(projects[i])openProj(projects[i].id);else location.hash='#skills'});
+
+/* ---------- typed role ---------- */
+const roles=['RAG pipelines that cite their sources.','APIs that answer in milliseconds.','models that explain themselves.','full-stack AI products.'];
+{let r=0,c=0,del=false;const el=$('#typed');const tick=()=>{const s=roles[r];el.textContent=s.slice(0,c);if(!del&&c<s.length){c++;setTimeout(tick,55)}else if(!del){del=true;setTimeout(tick,1600)}else if(c>0){c--;setTimeout(tick,25)}else{del=false;r=(r+1)%roles.length;setTimeout(tick,300)}};tick()}
+
+/* ---------- robot head tracking ---------- */
+const head=$('#head'),face=$('#face'),shell=head.querySelector('.shell');
+let tx=0,ty=0,cx=0,cy=0,last=performance.now(),haveMouse=false;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const aim=(x,y)=>{const r=head.getBoundingClientRect();const hx=r.left+r.width/2,hy=r.top+r.height/2;tx=Math.max(-1,Math.min(1,(x-hx)/(innerWidth*.45)));ty=Math.max(-1,Math.min(1,(y-hy)/(innerHeight*.5)));last=performance.now();haveMouse=true};
+addEventListener('pointermove',e=>aim(e.clientX,e.clientY),{passive:true});
+addEventListener('touchmove',e=>{const t=e.touches[0];if(t)aim(t.clientX,t.clientY)},{passive:true});
+
+const loop=t=>{
+  if(performance.now()-last>3500){tx=Math.sin(t/1400)*.6;ty=Math.sin(t/2100)*.25}
+  const k=reduce?1:.09;cx+=(tx-cx)*k;cy+=(ty-cy)*k;
+  head.style.transform=`translate3d(${cx*14}px,${cy*8}px,0) rotateY(${cx*30}deg) rotateX(${-cy*22}deg) rotateZ(${cx*3}deg)`;
+  face.style.transform=`translate(calc(-50% + ${cx*30}px),calc(-50% + ${cy*24}px))`;
+  shell.style.boxShadow=`inset ${-10-cx*10}px ${-14-cy*8}px 24px rgba(0,0,0,.35),inset ${8-cx*6}px ${10-cy*6}px 18px rgba(255,255,255,.6)`;
+  requestAnimationFrame(loop)};
+let lastX=0,lastY=0;addEventListener('pointermove',e=>{lastX=e.clientX;lastY=e.clientY},{passive:true});
+requestAnimationFrame(loop);
+// blink + happy on hover of buttons
+const eyes=$$('.eye');
+const blink=()=>{eyes.forEach(e=>e.classList.add('blink'));setTimeout(()=>{eyes.forEach(e=>e.classList.remove('blink'))},130);setTimeout(blink,2500+Math.random()*3000)};
+setTimeout(blink,2000);
+document.addEventListener('pointerover',e=>{face.classList.toggle('happy',!!e.target.closest('.btn,.chip,.proj,.tab,.row'))});
+
+/* ---------- projects ---------- */
+const vis={
+ graph:`<svg viewBox="0 0 300 150"><g stroke="#38c8ff" stroke-opacity=".5"><line x1="60" y1="40" x2="150" y2="75"/><line x1="150" y1="75" x2="240" y2="35"/><line x1="150" y1="75" x2="100" y2="120"/><line x1="150" y1="75" x2="220" y2="115"/><line x1="240" y1="35" x2="220" y2="115"/><line x1="60" y1="40" x2="100" y2="120"/></g><g fill="#7c5cff"><circle cx="150" cy="75" r="11"><animate attributeName="r" values="10;13;10" dur="2s" repeatCount="indefinite"/></circle></g><g fill="#3dffa0"><circle cx="60" cy="40" r="6"/><circle cx="240" cy="35" r="7"/><circle cx="100" cy="120" r="6"/><circle cx="220" cy="115" r="8"/></g><text x="12" y="140" fill="#8d93a3" font-family="JetBrains Mono" font-size="10">knowledge graph · page-cited</text></svg>`,
+ pulse:`<svg viewBox="0 0 300 150" preserveAspectRatio="none"><polyline fill="none" stroke="#3dffa0" stroke-width="2" points="0,100 30,96 50,80 70,92 90,60 110,70 130,40 150,64 170,52 190,30 210,58 230,44 250,70 270,50 300,56"><animate attributeName="stroke-dasharray" values="0,700;700,0" dur="3s" repeatCount="indefinite"/></polyline><g fill="#38c8ff" fill-opacity=".25">${Array.from({length:15},(_,i)=>`<rect x="${i*20+4}" y="${150-(20+((i*37)%50))}" width="12" height="${20+((i*37)%50)}"/>`).join('')}</g><text x="12" y="18" fill="#8d93a3" font-family="JetBrains Mono" font-size="10">req/s · live</text></svg>`,
+ scan:`<svg viewBox="0 0 300 150"><defs><radialGradient id="hm"><stop offset="0" stop-color="#ff6a3d" stop-opacity=".8"/><stop offset="1" stop-color="#ffd23d" stop-opacity="0"/></radialGradient></defs><g fill="none" stroke="#5b6170"><path d="M150 20 V130"/><path d="M150 40 C110 40 90 70 92 120 C120 128 140 120 145 100"/><path d="M150 40 C190 40 210 70 208 120 C180 128 160 120 155 100"/><path d="M110 60 h80 M104 78 h92 M100 96 h100"/></g><circle cx="182" cy="92" r="26" fill="url(#hm)"/><rect x="160" y="70" width="46" height="44" fill="none" stroke="#3dffa0" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="0" y="0" width="300" height="2" fill="#38c8ff" opacity=".7"><animate attributeName="y" values="10;140;10" dur="3s" repeatCount="indefinite"/></rect></svg>`
+};
+$('#grid').innerHTML=projects.map(p=>`<button class="card proj rv" data-id="${p.id}" data-cat="${p.cat.join(' ')}"><div class="shot${p.fit?' contain':''}"><img src="${p.shot}" alt="${p.alt}" loading="lazy"></div><h3>${p.name}</h3><p>${p.short}</p><div class="metric">${p.m.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div><div class="stack">${p.stack.map(s=>`<span>${s}</span>`).join('')}</div><span class="more">Read case study →</span></button>`).join('');
+$('#filters').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;$$('.chip').forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;$$('.proj').forEach(p=>p.classList.toggle('hide',f!=='all'&&!p.dataset.cat.split(' ').includes(f)))});
+const dlg=$('#dlg');
+const openProj=id=>{const p=projects.find(x=>x.id===id);if(!p)return;$('#dbody').innerHTML=`<span class="lbl">case study</span><h3>${p.name}</h3><div class="proj" style="padding:0;cursor:default"><div class="vis" style="height:170px">${vis[p.vis]}</div></div><div class="metric">${p.m.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul><span class="dlbl">${p.fit?'pipeline':'screenshot'}</span><div class="dshot${p.fit?' contain':''}"><img src="${p.shot}" alt="${p.alt}"></div><div class="stack">${p.stack.map(s=>`<span>${s}</span>`).join('')}</div><div class="cta"><a class="btn glow" href="${GH}" target="_blank" rel="noopener">View on GitHub ↗</a></div>`;try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('.proj');if(b)openProj(b.dataset.id)});
+$('#dx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* ---------- skills ---------- */
+$('#side').innerHTML=skills.map((s,i)=>`<button role="tab" data-i="${i}" class="${i?'':'on'}">${s.t}<small>${s.tags.length+s.bars.length} tools</small></button>`).join('');
+const showSkill=i=>{const s=skills[i];$$('#side button').forEach((b,j)=>b.classList.toggle('on',j===i));$('#pane').innerHTML=`<h3>${s.t}</h3><p>${s.d}</p><div class="bars">${s.bars.map(([n,v])=>`<div class="bar"><span>${n}</span><i><b data-w="${v}"></b></i></div>`).join('')}</div><div class="tags">${s.tags.map(t=>`<span>${t}</span>`).join('')}</div>`;requestAnimationFrame(()=>setTimeout(()=>$$('.bar b').forEach(b=>b.style.width=b.dataset.w+'%'),40))};
+$('#side').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showSkill(+b.dataset.i)});
+showSkill(0);
+$('#ach').innerHTML=ach.map(([i,b,s])=>`<div class="card rv"><div class="ic">${i}</div><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* ---------- copy email ---------- */
+$('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('vaishnavireddy5831@gmail.com');e.target.textContent='Copied ✓'}catch(_){e.target.textContent='Select & copy'}setTimeout(()=>e.target.textContent='Copy',1800)});
+
+/* ---------- menu ---------- */
+$('#menu').addEventListener('click',()=>{const o=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)});
+$('#links').addEventListener('click',()=>$('#links').classList.remove('open'));
+
+/* ---------- reveal, counters, active nav ---------- */
+const countUp=el=>{const n=+el.dataset.n,d=+(el.dataset.d||0),s=el.dataset.s||'';const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1200),v=n*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const revealObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('[data-n]').forEach(countUp);revealObs.unobserve(en.target)}}),{threshold:.15});
+$$('.rv').forEach(el=>revealObs.observe(el));
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=en.target.id;$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));$$('.pager a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['home','about','work','experience','skills','contact'].forEach(id=>navObs.observe(document.getElementById(id)));
+}
+</script>
+</body>
+</html>
